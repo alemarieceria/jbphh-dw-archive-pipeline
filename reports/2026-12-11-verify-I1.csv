@@ -141,6 +141,7 @@ files,DOC-0138,raw/cpf-navy/Enclosure-1-UDF-Plan-Public.pdf,ok,,
 files,DOC-0139,raw/cpf-navy/Flushing-Plan-Graphic-V6-19DEC21.pdf,ok,,
 files,DOC-0140,raw/cpf-navy/SAP_Fact_Sheet.pdf,ok,,
 files,DOC-0141,raw/cpf-navy/20220104 FINAL NON-RESIDENTIAL FLUSHING SOP.pdf,ok,,
+files,DOC-0142,raw/cpf-navy/Final Home Flushing Plan 122321 signed bcastell_seng_dbrixius ho.pdf,ok,,
 files,DOC-0144,raw/doh/21-165-DOH-advises-Navy-water-system-consumers-not-to-drink-consume-tap-water.pdf,ok,,
 files,DOC-0146,raw/doh/DOHGuidanceOnApproachToAmendPublicHealthAdvisory.20220212-part-1-signed.pdf,ok,,
 files,DOC-0147,raw/doh/JP-5-DW-Screening-Level-Technical-Memo-02.12.22.pdf,ok,,
@@ -177,11 +178,10 @@ files,DOC-0169,web-captures/jbphh-safewaters/2026-07-10_jbphh-safewaters_zone-i1
 listings,,navy,ok,109,"109 results on the listing, 109 matched to catalog rows"
 listings,,doh,ok,14,"14 results on the listing, 14 matched to catalog rows"
 catalog,,,ok,,"No problems (documents.csv 349 rows, document_links.csv 26 rows, zones.csv 20 rows, communities.csv 33 rows)"
-counts,,done,count,163,
+counts,,done,count,164,
 counts,,link_only,count,180,
-counts,,to_find,count,6,
+counts,,to_find,count,5,
 gaps,DOC-0135,plan_addendum,known_gap,,to_find: Drinking Water Sampling Plan Addendum 2
-gaps,DOC-0142,sop,known_gap,,to_find: Residential Flushing SOP
 gaps,DOC-0143,regulatory_directive,known_gap,,to_find: DOH Directive One - Flushing Requirements
 gaps,DOC-0145,guidance,known_gap,,to_find: DOH Guidance on the Approach to Amending the Drinking Water Health Advisory
 gaps,DOC-0148,guidance,known_gap,,to_find: DOH Guidance for Active Irrigation Line Purging and Flushing
