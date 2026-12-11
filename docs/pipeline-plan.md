@@ -99,12 +99,12 @@ Each step gets a section, with a stepped diagram, in `notebooks/workflows.ipynb`
 
 ### 5–7. Status details
 
-- **Catalog:** 349 rows for I1. The first 169 were built manually: 162 collected (149 files
-  downloaded, 13 web pages captured manually), 7 still to find (6 governing documents, 1 Navy
-  communication), deferred until after data processing; none holds results data. DOC-0170 to
+- **Catalog:** 349 rows for I1. The first 169 were built manually: 163 collected (149 files
+  downloaded, 1 file downloaded manually in a browser, 13 web pages captured manually), 6 still to find
+  (5 governing documents, 1 Navy communication), deferred until after data processing; none holds results data. DOC-0170 to
   DOC-0349 are monitoring documents cataloged as `link_only` by `archive merge`.
   `catalog/document_links.csv` has 26 checked links for I1's lab reports and the DOH tables.
-  Every collected file has a fingerprint (the 13 captures, 12 since 2026-11-23 and DOC-0161 since 2026-12-11).
+  Every collected file has a fingerprint (the 13 captures and the one manually saved file, DOC-0138: 12 since 2026-11-23, the others since 2026-12-11).
 - **Discrepancy log:** 21 findings (FND-0001 to FND-0021); 9 confirmed, 12 to verify.
 - **Page captures** to automate with Playwright: PDF, single-file web page (MHTML) and PNG per page.
   `archive capture` takes over the 13 pages captured manually and records a fingerprint for
